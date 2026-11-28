@@ -2,7 +2,7 @@
   "id": "ai-bg-remover",
   "name": "AI Background Removal (Rembg / ONNX)",
   "author": "fobakic",
-  "version": "0.2.0",
-  "description": "Optional AI cutout module downloaded separately to keep core lightweight.",
+  "version": "0.2.1",
+  "description": "Real ONNX/Rembg cutout (isnet-anime & u2net) for static & animated overlays.",
   "official_only": true
 }
