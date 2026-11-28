@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "updated_at": "2026-11-28",
+  "items": [
+    {
+      "id": "openanima_logo",
+      "name": "OpenAnima Official Logo",
+      "author": "fobakic",
+      "category": "png",
+      "version": "1.0.0",
+      "description": "High-contrast OpenAnima emblem overlay (transparent PNG).",
+      "file_name": "openanima_logo.png",
+      "file_url": "https://raw.githubusercontent.com/fobakic/OpenAnima-Hub/main/packs/png/openanima_logo.png",
+      "preview_url": "https://raw.githubusercontent.com/fobakic/OpenAnima-Hub/main/packs/png/openanima_logo.png",
+      "size_bytes": 134538,
+      "has_unique": false,
+      "official_only": false
+    },
+    {
+      "id": "test_pet_basic",
+      "name": "Test Pet (Basic)",
+      "author": "OpenAnima",
+      "category": "pets",
+      "version": "1.0.0",
+      "description": "Clean test pet pack with all 7 labeled states (idle/walk/fall/sleep/flip/jump/drag).",
+      "file_name": "test_pet_basic.opanim",
+      "file_url": "https://raw.githubusercontent.com/fobakic/OpenAnima-Hub/main/packs/pets/test_pet_basic.opanim",
+      "preview_url": "https://raw.githubusercontent.com/fobakic/OpenAnima-Hub/main/packs/pets/previews/test_pet_basic.png",
+      "size_bytes": 14081,
+      "has_unique": false,
+      "official_only": false
+    },
+    {
+      "id": "test_pet_unique",
+      "name": "Test Pet (Unique FX)",
+      "author": "OpenAnima",
+      "category": "pets",
+      "version": "1.0.0",
+      "description": "Test pet pack with all 7 states + continuous spring, shake & scripted sleep wave.",
+      "file_name": "test_pet_unique.opanim",
+      "file_url": "https://raw.githubusercontent.com/fobakic/OpenAnima-Hub/main/packs/pets/test_pet_unique.opanim",
+      "preview_url": "https://raw.githubusercontent.com/fobakic/OpenAnima-Hub/main/packs/pets/previews/test_pet_unique.png",
+      "size_bytes": 15761,
+      "has_unique": true,
+      "official_only": false
+    },
+    {
+      "id": "ai-bg-remover",
+      "name": "AI Background Removal (Rembg / ONNX)",
+      "author": "fobakic",
+      "category": "packages",
+      "version": "0.2.0",
+      "description": "Optional AI cutout module downloaded separately to keep core lightweight.",
+      "file_name": "ai-bg-remover.zip",
+      "file_url": "https://raw.githubusercontent.com/fobakic/OpenAnima-Hub/main/packs/packages/ai-bg-remover.zip",
+      "preview_url": null,
+      "size_bytes": 861,
+      "has_unique": false,
+      "official_only": true
+    }
+  ]
+}

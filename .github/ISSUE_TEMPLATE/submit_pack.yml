@@ -1,0 +1,36 @@
+name: Submit Community Pack (PNG / JPG / GIF / APNG / Pets)
+description: Submit an overlay animation or .opanim desktop pet pack to OpenAnima Hub. (Packages are maintainer-only.)
+title: "[Pack]: <Name>"
+labels: ["community-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share your overlay or `.opanim` desktop pet with OpenAnima users!
+        > **Note:** Community submissions support **PNG, JPG, GIF, APNG, and Pets (`.opanim`)** only. Official extension **Packages** can only be published by the repository owner.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - pets (.opanim)
+        - png
+        - jpg
+        - gif
+        - apng
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author (GitHub username)
+      placeholder: "@your_handle"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description & File Attachment
+      description: Drag and drop your file (.opanim / .png / .jpg / .gif / .apng) below, or open a PR placing it in `packs/<category>/`.
+    validations:
+      required: true
